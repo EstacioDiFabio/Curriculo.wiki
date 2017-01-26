@@ -14,5 +14,5 @@ Lógica de Programação 40hrs - Flexxo <br>
 PHP Developer 120hrs - Flexxo <br>
 
 <h4>Experiência Profissional</h4>
-Estágio em Programação- Keyworks - 07/12/2014 á 07/08/2015
-Programador - Keyworks - 07/08/2015 - Atualmente.
+Estágio em Programação- Keyworks - 07/12/2014 á 07/08/2015 <br>
+Programador - Keyworks - 07/08/2015 - Atualmente. <br>
