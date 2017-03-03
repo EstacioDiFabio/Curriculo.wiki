@@ -16,3 +16,13 @@ PHP Developer 120hrs - Flexxo <br>
 <h4>Experiência Profissional</h4>
 Estágio em Programação- Keyworks - 07/12/2014 á 07/08/2015 <br>
 Programador - Keyworks - 07/08/2015 - Atualmente. <br>
+
+<h4>Conhecimentos Gerais</h4>
+PHP 5.*, PHP7
+HTML5, 
+CSS3
+Javascript5
+Jquery
+Angular
+MySql
+Postgresql
